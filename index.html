@@ -1,0 +1,201 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Pulkit Suman | Developer Portfolio</title>
+    <meta name="description" content="Portfolio of Pulkit Suman, AI & Data Science Student, Java Developer, and React Learner.">
+    <!-- Google Fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&family=Outfit:wght@400;600;800&display=swap" rel="stylesheet">
+    <!-- Boxicons for icons -->
+    <link href='https://unpkg.com/boxicons@2.1.4/css/boxicons.min.css' rel='stylesheet'>
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+    <div class="background-effects">
+        <div class="holographic-grid"></div>
+        <canvas id="space-canvas"></canvas>
+        <div class="glow glow-1"></div>
+        <div class="glow glow-2"></div>
+        <div class="glow glow-3"></div>
+        <div class="floating-shape shape-1"></div>
+        <div class="floating-shape shape-2"></div>
+        <div class="floating-shape shape-3"></div>
+    </div>
+
+    <nav class="navbar">
+        <div class="nav-content">
+            <a href="#home" class="logo">PS.</a>
+            <ul class="nav-links">
+                <li><a href="#about">About</a></li>
+                <li><a href="#projects">Projects</a></li>
+                <li><a href="#skills">Skills</a></li>
+                <li><a href="#contact">Contact</a></li>
+            </ul>
+        </div>
+    </nav>
+
+    <main>
+        <!-- Hero Section -->
+        <section id="home" class="hero">
+            <div class="hero-content reveal">
+                <p class="greeting">Hi, my name is</p>
+                <h1 class="name">Pulkit Suman.</h1>
+                <h2 class="title" style="font-size: clamp(1.2rem, 2.5vw, 1.8rem);">MERN Stack Developer <span class="highlight">|</span> Building with React, Node.js & MongoDB</h2>
+                <p class="tagline">Jaipur, Rajasthan, India</p>
+                <div class="cta-buttons">
+                    <a href="#projects" class="btn primary-btn">View My Work</a>
+                    <a href="#contact" class="btn secondary-btn">Get In Touch</a>
+                </div>
+            </div>
+            <div class="hero-image reveal-right">
+                <div class="image-container">
+                    <img src="profile.jpg" alt="Pulkit Suman" class="profile-img" onerror="this.src='https://via.placeholder.com/350x450/020617/0ea5e9?text=Profile+Image'">
+                </div>
+            </div>
+        </section>
+
+        <!-- About Section -->
+        <section id="about" class="about section">
+            <h2 class="section-title reveal">About Me</h2>
+            <div class="about-content">
+                <div class="about-text reveal">
+                    <p>Hello! I'm Pulkit, a passionate <strong>MERN Stack Developer</strong> based in Jaipur, Rajasthan. I enjoy creating things that live on the internet, from robust backend systems to modern user interfaces.</p>
+                    <p>My goal is to combine strong technical skills with creativity to develop <strong>secure, scalable, and user-friendly solutions</strong>.</p>
+                    <p>When I'm not coding, I am connecting with like-minded professionals, learning from mentors, and collaborating on innovative ideas.</p>
+                </div>
+                <div class="about-stats reveal-right">
+                    <div class="stat-card">
+                        <h3>MERN</h3>
+                        <p>Stack Developer</p>
+                    </div>
+                    <div class="stat-card">
+                        <h3>India</h3>
+                        <p>Jaipur, Rajasthan</p>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Projects Section -->
+        <section id="projects" class="projects section">
+            <h2 class="section-title reveal">Featured Projects</h2>
+            <div class="project-grid">
+                
+                <div class="project-card reveal">
+                    <div class="project-header">
+                        <i class='bx bx-message-rounded-dots project-icon'></i>
+                        <div class="project-links">
+                            <a href="#" aria-label="GitHub Link"><i class='bx bxl-github'></i></a>
+                        </div>
+                    </div>
+                    <h3 class="project-title">Encrypted Chat App</h3>
+                    <p class="project-description">A secure communication platform featuring end-to-end encryption and an integrated AI keyword monitoring system to ensure safe and intelligent chatting experiences.</p>
+                    <ul class="project-tech">
+                        <li>Java</li>
+                        <li>Encryption API</li>
+                        <li>AI Integration</li>
+                    </ul>
+                </div>
+
+                <div class="project-card reveal">
+                    <div class="project-header">
+                        <i class='bx bx-credit-card project-icon'></i>
+                        <div class="project-links">
+                            <a href="#" aria-label="GitHub Link"><i class='bx bxl-github'></i></a>
+                        </div>
+                    </div>
+                    <h3 class="project-title">Payment System</h3>
+                    <p class="project-description">A robust and scalable payment processing backend built using Spring Boot. Implements secure transactional patterns and exposes efficient RESTful APIs.</p>
+                    <ul class="project-tech">
+                        <li>Spring Boot</li>
+                        <li>Java</li>
+                        <li>REST APIs</li>
+                    </ul>
+                </div>
+
+                <div class="project-card reveal">
+                    <div class="project-header">
+                        <i class='bx bx-link project-icon'></i>
+                        <div class="project-links">
+                            <a href="#" aria-label="GitHub Link"><i class='bx bxl-github'></i></a>
+                        </div>
+                    </div>
+                    <h3 class="project-title">Blockchain Tech Blog</h3>
+                    <p class="project-description">A modern content management system catering to blockchain technology topics. Features a clean UI for reading and managing technical articles.</p>
+                    <ul class="project-tech">
+                        <li>React</li>
+                        <li>Node.js</li>
+                        <li>MongoDB</li>
+                    </ul>
+                </div>
+
+            </div>
+        </section>
+
+        <!-- Skills Section -->
+        <section id="skills" class="skills section">
+            <h2 class="section-title reveal">Technical Skills</h2>
+            <div class="skills-container reveal">
+                <div class="skill-category">
+                    <h3>Frontend</h3>
+                    <div class="skill-tags">
+                        <span class="skill-tag"><i class='bx bxl-react'></i> React</span>
+                        <span class="skill-tag"><i class='bx bxl-html5'></i> HTML5</span>
+                        <span class="skill-tag"><i class='bx bxl-css3'></i> CSS3</span>
+                        <span class="skill-tag"><i class='bx bxl-javascript'></i> JavaScript</span>
+                    </div>
+                </div>
+                <div class="skill-category">
+                    <h3>Backend</h3>
+                    <div class="skill-tags">
+                        <span class="skill-tag"><i class='bx bxl-java'></i> Java</span>
+                        <span class="skill-tag"><i class='bx bxl-spring-boot'></i> Spring Boot</span>
+                        <span class="skill-tag"><i class='bx bx-server'></i> REST APIs</span>
+                    </div>
+                </div>
+                <div class="skill-category">
+                    <h3>Tools</h3>
+                    <div class="skill-tags">
+                        <span class="skill-tag"><i class='bx bxl-git'></i> Git</span>
+                        <span class="skill-tag"><i class='bx bxl-github'></i> GitHub</span>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Contact Section -->
+        <section id="contact" class="contact section">
+            <h2 class="section-title reveal">Get In Touch</h2>
+            <div class="contact-content reveal">
+                <p>I'm currently looking for new opportunities and internships. Whether you have a question or just want to say hi, I'll try my best to get back to you!</p>
+                <div class="contact-cards">
+                    <a href="mailto:pulkitsuman007@gmail.com" class="contact-card">
+                        <i class='bx bx-envelope'></i>
+                        <h3>Email</h3>
+                        <span>Say Hello</span>
+                    </a>
+                    <a href="https://www.linkedin.com/in/pulkit-suman-30728b367" target="_blank" class="contact-card">
+                        <i class='bx bxl-linkedin'></i>
+                        <h3>LinkedIn</h3>
+                        <span>Connect</span>
+                    </a>
+                    <a href="https://github.com/pulkit912" target="_blank" class="contact-card">
+                        <i class='bx bxl-github'></i>
+                        <h3>GitHub</h3>
+                        <span>Follow Me</span>
+                    </a>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <footer>
+        <p>Built with ❤️ by Pulkit Suman</p>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>
